@@ -1,87 +1,97 @@
-🧑‍💻 About Me
+# Hi, I'm Shiva Jadaun 👋
 
-I'm a B.Tech undergraduate in Electrical Engineering at Motilal Nehru National Institute of Technology (MNNIT), Allahabad (CGPA: 8.9/10.0), passionate about building intelligent, low-latency software and autonomous systems.
+🎓 B.Tech student at MNNIT Allahabad  
+💻 Machine Learning, Agentic AI & Full-Stack Systems Engineer  
+🚀 Building scalable real-time platforms, ML pipelines, and multi-agent workflows  
 
-My work sits at the intersection of Machine Learning, scalable full-stack architecture, and robotics—ranging from real-time anomaly detection models and sub-100ms event pipelines to computer vision and kinematics for autonomous hardware.
+---
 
-🔭 Currently exploring: Agentic AI and multi-agent orchestration—building Testing Agent, where a lead agent dynamically spawns smaller specialized agents to divide and execute workflows.
+## 🚀 About Me
 
-🛠️ What I enjoy building: Real-time distributed backends, production-grade web apps, ML-driven security systems, and vision-guided robotics.
+I enjoy building end-to-end systems that combine machine learning with high-throughput backend architectures.  
+Currently focused on developing production-grade applications, exploring multi-agent AI orchestration, and sharpening problem-solving skills through competitive programming.
 
-🤖 Campus involvement: Tech Team Member at MNNIT Robotics Club and Core Team Member at MNNIT Think India Club.
+---
 
-💬 Ask me about: Machine Learning, System Design, Full-Stack Development (Next.js / Node.js / FastAPI), Data Structures & Algorithms, or Robotics.
+## 🛠️ Tech Stack
 
-🛠️ Tech Stack & Tools
+**Languages:**  
+C++ • Python • JavaScript (TypeScript) • SQL
 
-💻 Programming Languages
+**AI & ML Stack:**  
+PyTorch • TensorFlow • Keras • Scikit-Learn • OpenCV • NLP • Agentic AI • Multi-Agent Orchestration
 
-🧠 AI, Machine Learning & Computer Vision
+**Backend & Full-Stack:**  
+Next.js • React.js • Node.js • Express.js • FastAPI • Socket.io • REST APIs
 
-🌐 Full-Stack & Backend Frameworks
+**Databases & Tools:**  
+PostgreSQL • MongoDB • MySQL • Redis • Docker • Git • Postman
 
-🗄️ Databases & Caching
+---
 
-🤖 Robotics, DevOps & Developer Tools
+## 🚧 Featured Projects
 
-🚀 Featured Work
+### 🔹 CogniGuard – Behavioral Authentication ML Platform
 
-🛡️ CogniGuard — Behavioral Authentication ML Platform
+Real-time behavioral telemetry and anomaly detection platform for adaptive security.
 
-A real-time behavioral telemetry and trust-scoring platform designed to detect anomalous user sessions with sub-200ms end-to-end latency.
+- Concurrent data stream processing via Redis with sub-200ms trust scoring
+- 3 fine-tuned neural networks (LSTMs & Autoencoders) for keystroke dynamics and sensor mapping
+- 5-Agent Trust Orchestrator evaluating behavioral, financial, and threat signals
+- Built with TensorFlow, FastAPI, Next.js, PostgreSQL, and Redis
 
-Engineered a concurrent telemetry pipeline with Redis and FastAPI feeding 3 fine-tuned neural network models (LSTMs & Autoencoders) trained on keystroke dynamics and device sensor signals.
+🔗 Repo: https://github.com/shivaNthakur/CogniGuard
 
-Built a 5-Agent Trust Orchestrator to synthesize behavioral, financial, and threat intelligence signals for adaptive security responses.
+---
 
-Stack: TensorFlow • FastAPI • Next.js • PostgreSQL • Redis
+### 🔹 Mini SOC – Real-Time Security Operations Center
 
-📡 Real-Time Mini SOC — Security Operations Center
+Scalable cyber threat monitoring dashboard combining live log streaming with AI-based anomaly detection.
 
-A scalable cyber threat monitoring and detection dashboard combining high-throughput log streaming with AI-based network anomaly detection.
+- High-throughput event pipeline using Node.js, Socket.io, and Redis Pub/Sub (sub-100ms latency)
+- Hybrid detection engine pairing signature-based rules with a TensorFlow LSTM model
+- Role-Based Access Control (RBAC) and IP Geolocation mapping for live threats
+- Built with Node.js, Redis, MongoDB, Socket.io, Python, and TensorFlow
 
-Architected a Node.js, Socket.io, and Redis Pub/Sub event pipeline streaming live attack logs to the analyst UI with sub-100ms latency.
+🔗 Repo: https://github.com/shivaNthakur/microsoc-command-centre
 
-Deployed a hybrid threat engine pairing signature-based rules (SQLi, XSS, DoS, brute-force) with a TensorFlow LSTM model for zero-day anomaly classification, complete with RBAC and IP geolocation mapping.
+---
 
-Stack: Node.js • Socket.io • Redis • TensorFlow • MongoDB • Next.js
+### 🔹 AtomQuest – Enterprise Goal Setting & Tracking Portal
 
-🎯 AtomQuest — Enterprise Goal Setting & Tracking Portal
+Full-stack OKR goal management platform supporting Employee, Manager, and Admin workflows.
 
-A full-stack OKR management platform enabling real-time collaboration across Employee, Manager, and Admin roles.
+- Multi-role goal lifecycle system with strict business rule validation
+- Real-time collaborative Kanban boards and live approvals via Socket.io and Upstash Redis
+- Automated email alerts, rule-based escalations, and Excel/CSV performance exports
+- Built with Next.js 15, PostgreSQL, Prisma, Redis, and Socket.io
 
-Built a multi-role goal lifecycle (Draft → Submitted → Locked) with strict validation rules, live Kanban sync via Socket.io + Upstash Redis, automated email notifications, and rule-based escalation workflows.
+🔗 Repo: https://github.com/shivaNthakur/AtomQuest-Portal
 
-Implemented quarterly UoM scoring formulas, QoQ analytics dashboards, and color-coded Excel/CSV reporting.
+---
 
-Stack: Next.js 15 • PostgreSQL • Prisma • Redis • Socket.io
+### 🔹 Testing Agent – Multi-Agent Orchestration *(In Progress)*
 
-🦾 6-DOF Autonomous Robotic Arm
+Hierarchical agentic system designed for autonomous task decomposition and execution.
 
-A vision-guided articulated manipulator capable of detecting randomly placed objects and executing automated pick-and-place.
+- Primary orchestrator agent that dynamically spawns and coordinates multiple smaller sub-agents
+- Modular tool-calling and state management for parallelized workflows
 
-Designed the mechanical arm and geared parallel gripper in SolidWorks and built a 3D-printed prototype with closed-form Denavit-Hartenberg (DH) inverse kinematics.
+---
 
-Developed a ROS 2 perception pipeline using YOLOv8 + OpenCV on Raspberry Pi 5 to map target coordinates and actuate 7 metal-gear servos via Arduino Uno and PCA9685.
+## 🌱 Currently Learning
 
-Stack: ROS 2 • Python • OpenCV • YOLOv8 • C++ • Arduino • SolidWorks
+- Agentic AI & multi-agent orchestration architectures
+- Distributed backend systems & system design fundamentals
+- Competitive programming
 
-🤖 Testing Agent (In Progress)
+---
 
-An experimental multi-agent orchestration system where a lead coordinator agent dynamically spawns and manages smaller specialized sub-agents to decompose, execute, and verify complex tasks autonomously.
+## 📫 Connect With Me
 
-Stack: Python • Agentic AI • Multi-Agent Systems
+📧 Email: shjadoniva@gmail.com  
+🔗 LinkedIn: https://www.linkedin.com/in/shiva-jadaun-38707831b/  
 
-🏆 Achievements & Problem Solving
+---
 
-🏅 AtomQuest Hackathon 2026 (Atomberg): Ranked in the Top 50 Finalists out of 8,000+ participants nationwide.
-
-🥇 Dev or Die Hackathon: Secured 4th Position globally among 150 competing teams.
-
-📈 AINCAT: Ranked 362nd out of 400,000+ candidates nationwide.
-
-📊 GitHub Analytics
-
-📫 Let's Connect
-
-I'm always open to collaborating on ML/Agentic AI, scalable backend systems, or robotics projects—feel free to reach out!
+⭐ *Always open to collaboration, hackathons, and interesting engineering problems.*
