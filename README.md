@@ -58,7 +58,7 @@ Full-stack OKR goal management platform supporting Employee, Manager, and Admin 
 
 ---
 
-### 🔹 CogniGuard – Behavioral Authentication ML Platform
+### 🔹 CogniGuard – Behavioral Authentication ML Platform *(In Progress)*
 
 Real-time behavioral telemetry and anomaly detection platform for adaptive security.
 
