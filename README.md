@@ -31,18 +31,6 @@ PostgreSQL • MongoDB • MySQL • Redis • Docker • Git • Postman
 
 ## 🚧 Featured Projects
 
-### 🔹 CogniGuard – Behavioral Authentication ML Platform
-
-Real-time behavioral telemetry and anomaly detection platform for adaptive security.
-
-- Concurrent data stream processing via Redis with sub-200ms trust scoring
-- 3 fine-tuned neural networks (LSTMs & Autoencoders) for keystroke dynamics and sensor mapping
-- 5-Agent Trust Orchestrator evaluating behavioral, financial, and threat signals
-- Built with TensorFlow, FastAPI, Next.js, PostgreSQL, and Redis
-
-🔗 Repo: https://github.com/shivaNthakur/CogniGuard
-
----
 
 ### 🔹 Mini SOC – Real-Time Security Operations Center
 
@@ -67,6 +55,19 @@ Full-stack OKR goal management platform supporting Employee, Manager, and Admin 
 - Built with Next.js 15, PostgreSQL, Prisma, Redis, and Socket.io
 
 🔗 Repo: https://github.com/shivaNthakur/AtomQuest-Portal
+
+---
+
+### 🔹 CogniGuard – Behavioral Authentication ML Platform
+
+Real-time behavioral telemetry and anomaly detection platform for adaptive security.
+
+- Concurrent data stream processing via Redis with sub-200ms trust scoring
+- 3 fine-tuned neural networks (LSTMs & Autoencoders) for keystroke dynamics and sensor mapping
+- 5-Agent Trust Orchestrator evaluating behavioral, financial, and threat signals
+- Built with TensorFlow, FastAPI, Next.js, PostgreSQL, and Redis
+
+🔗 Repo: https://github.com/shivaNthakur/CogniGuard
 
 ---
 
