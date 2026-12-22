@@ -18,9 +18,6 @@ Currently focused on developing production-grade applications, exploring multi-a
 **Languages:**  
 C++ • Python • JavaScript (TypeScript) • SQL
 
-**AI & ML Stack:**  
-PyTorch • TensorFlow • Keras • Scikit-Learn • OpenCV • NLP • Agentic AI • Multi-Agent Orchestration
-
 **Backend & Full-Stack:**  
 Next.js • React.js • Node.js • Express.js • FastAPI • Socket.io • REST APIs
 
